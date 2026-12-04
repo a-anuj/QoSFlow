@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "text": "block h6 and h7 from h8",
+    "type": "block_from",
+    "params": {
+      "sources": [
+        "h6",
+        "h7"
+      ],
+      "target": "h8"
+    },
+    "rules": [
+      {
+        "dpid": 4,
+        "priority": 200,
+        "action": "drop",
+        "match": {
+          "eth_src": "00:00:00:00:00:06",
+          "eth_dst": "00:00:00:00:00:08"
+        }
+      },
+      {
+        "dpid": 4,
+        "priority": 200,
+        "action": "drop",
+        "match": {
+          "eth_src": "00:00:00:00:00:07",
+          "eth_dst": "00:00:00:00:00:08"
+        }
+      }
+    ],
+    "queue_changes": [],
+    "id": "i-0001"
+  }
+]
